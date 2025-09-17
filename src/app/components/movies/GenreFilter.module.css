@@ -1,0 +1,30 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.select {
+  background-color: #141414;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.6);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+  appearance: none;
+  cursor: pointer;
+}
+
+.select:focus {
+  outline: none;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.9);
+  background-color: #1f1f1f;
+}
+
+.select option {
+  background-color: #141414;
+  color: #fff;
+}

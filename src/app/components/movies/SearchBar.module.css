@@ -1,0 +1,30 @@
+.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.input {
+  width: 60%;
+  max-width: 600px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  background-color: #141414;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.6);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.input::placeholder {
+  color: #aaa;
+  font-weight: 500;
+}
+
+.input:focus {
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.9);
+  background-color: #1f1f1f;
+}
